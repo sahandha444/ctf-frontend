@@ -16,7 +16,7 @@ export default function AdminDashboard({ token, onLogout }) {
   const [generatedTeam, setGeneratedTeam] = useState(null);
 
   // Challenge manager state
-  const [categories] = useState(["Bloodline", "Archive", "Cipher", "Relic", "Desync", "Fragment", "Vision"]);
+  const [categories] = useState(["Bloodline", "Archive", "Cipher", "Relic", "Desync", "Fragment", "Vision", "Memory", "Synchronization", "Brotherhood", "Templar", "Isu", "Artifact", "Nexus"]);
   const [selectedCategory, setSelectedCategory] = useState("Bloodline");
   const [selectedDifficulty, setSelectedDifficulty] = useState("Easy");
   const [challenges, setChallenges] = useState([]);
